@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jump-lab"
+version = "0.1.0"
+description = "Toy simulation of the jump number of two-dimensional (interval) orders (arXiv:2612.29080): exact subset-DP oracle, Ceroi rho=J+1, guillotine-partition 3-approximation, Mitas tableau identity, heuristics"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["jump_lab*"]
